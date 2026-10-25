@@ -1,0 +1,8 @@
+{
+  "name": "escale-mayenne",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "python3 -m http.server 4173 --directory public"
+  }
+}
